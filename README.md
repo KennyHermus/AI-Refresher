@@ -1,0 +1,1 @@
+Accelerated Hands-on Refresher of Basic AI Concepts
